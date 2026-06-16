@@ -1,0 +1,37 @@
+               .button
+             {
+               background-color: rgb(18, 68, 231);
+               border-radius: 10px;
+               color: rgb(175, 121, 22);
+               padding: 15px;
+               text-align: center;
+               text-decoration: dotted;
+               font-size: 25px;
+               cursor: pointer;
+               height: 30px;
+               width: 70px;
+               float: right;
+               margin-right: 8px;
+               margin-bottom: 5px;
+               margin-top: 8px;
+               text-decoration: none;
+            }
+            a{color: beige;
+            text-decoration: none;}
+
+            a:hover{color: #e8fa44;
+            }
+            .back
+            {
+                background-color: red; padding: 15px;
+               text-align: center;
+               text-decoration: dotted;
+               font-size: 25px;
+               cursor: pointer;
+               height: 30px;
+               width: 70px;
+               float: left;
+               border-radius: 10px;
+               margin-top: -14px;
+               margin-left:-1230px;
+            }
